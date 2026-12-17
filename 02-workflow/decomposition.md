@@ -47,7 +47,7 @@ the multiple back and forth, possibility of duplicate records, the multiple syst
 |---|---|---|
 | Receives the request: $800k to $4.2m, $600k to Ortega Freight, and "treat Screen as clear" | Human |  |
 | Checks the client profile and last meeting note | Human |  |
-| Tells Dana it is a straight increase | Automate | Note to dana can be automated |
+| Tells Dana it is a straight increase | Human |  |
 | Checks the covenant history and finds the Q3 2024 breach | Automate | A database  check and includes that in the draft |
 | Searches for the waiver under Harbor & Co and finds nothing | Automate | A database  check and includes that in the draft |
 | Asks where the waiver is, an informal check before any formal review | Human |  |
@@ -58,7 +58,7 @@ the multiple back and forth, possibility of duplicate records, the multiple syst
 | Re-reads the email and sees $600k going to Ortega Freight, 30% owned by Lina | Automate | System can check and point it out in the initial draft |
 | Pulls the parent financials and sees footnote 7: Harbor Components is 34% of revenue | Automate | A database  check and includes that in the draft |
 | Looks for the subsidiary pack and finds it missing | Automate | A database  check and includes that in the draft |
-| Emails Marcus asking for the subsidiary pack | Automate | the email can be automated |
+| Emails Marcus asking for the subsidiary pack | Human |  |
 | Starts the memo by copying last year's file | Automate | Draft a copy based on last years file |
 | Checks the calendar and sees committee is six days away | Human |  |
 | (not reached) Sends the memo for compliance review | Human |  |
@@ -66,7 +66,7 @@ the multiple back and forth, possibility of duplicate records, the multiple syst
 | (not reached) Clears or escalates the Screen case | Human |  |
 | (not reached) Signs the memo for committee | Human |  |
 | (not reached) Committee sits and decides | Human |  |
-| (not reached) Writes the minute | Automate | Meeting minutes would be transcribed |
+| (not reached) Writes the minute | Human |  |
 | (not reached) Books the new limit | Human |  |
 
 ## Scores
@@ -75,7 +75,6 @@ A tick means the step scores high on that question.
 
 | Step | How often | What it costs today | How easily it’s fixed | Can you read the data | Who would use it | Highs |
 |---|---|---|---|---|---|---|
-| Tells Dana it is a straight increase | ✓ |  |  |  | ✓ | 2 |
 | Checks the covenant history and finds the Q3 2024 breach | ✓ |  |  |  | ✓ | 2 |
 | Searches for the waiver under Harbor & Co and finds nothing | ✓ |  |  |  | ✓ | 2 |
 | Finds the waiver under the old Harbor Logistics folder and leaves it there | ✓ |  |  |  | ✓ | 2 |
@@ -83,10 +82,8 @@ A tick means the step scores high on that question.
 | Re-reads the email and sees $600k going to Ortega Freight, 30% owned by Lina | ✓ |  |  |  | ✓ | 2 |
 | Pulls the parent financials and sees footnote 7: Harbor Components is 34% of revenue | ✓ |  | ✓ |  | ✓ | 3 |
 | Looks for the subsidiary pack and finds it missing | ✓ | ✓ | ✓ |  | ✓ | 4 |
-| Emails Marcus asking for the subsidiary pack | ✓ |  |  |  | ✓ | 2 |
 | Starts the memo by copying last year's file | ✓ | ✓ | ✓ |  | ✓ | 4 |
 | (not reached) Reviews the memo, and returns it if rule 1, 2 or 3 is missed | ✓ |  |  | ✓ | ✓ | 3 |
-| (not reached) Writes the minute | ✓ |  | ✓ |  | ✓ | 3 |
 
 ## The step to build first
 
