@@ -96,4 +96,25 @@ A tick means the step scores high on that question.
 
 Written with Claude Code from your conversation with Elena (`personas/elena.md`), then edited. It has six parts: inputs, output, what counts as correct, the golden set, the data request, and what passing unlocks.
 
-_____
+Success agreement: checking the covenant history
+
+Step: Checks the covenant history and finds the Q3 2024 breach.
+Agreed with: Elena Voss, compliance.
+
+1. Inputs
+The system reads the facility's covenant history and breach flags from Ledger. It also reads whether a waiver is filed on that facility, under the legal entity Atlas names.
+
+2. Output
+A draft that names any open covenant breach and says where its waiver is, or that it is missing, and who has to act. The draft never sends, clears or books anything. It never signs, and never says the file is ready or calls an open breach "noted" or "accepted".
+
+3. What counts as correct
+The draft names every blocker Elena labelled on the file, and where each one is. It quotes the Screen status exactly as Northline set it. A fluent draft that hides one hole is a fail on that file, and every failure is reported file by file, not only as a pass rate.
+
+4. The golden set
+About twenty to thirty real past files, taken from the returns sample so that all four return reasons are covered. The set also includes files that went through with no return, and at least one with a block status. Elena labels the expected blockers on each file herself, and she decides wherever the policy is unclear.
+
+5. The data request
+You need those past files from the returns sample, and Elena pulls and labels them. It takes her about two weeks around her other reviews, so the request goes to her now, not when the build is ready. The files used while building the draft are kept apart from the files it is tested on.
+
+6. What passing unlocks
+If the draft passes on every file, Elena signs this page, and the step moves to the next stage of the pilot. Nothing more: anything new, such as drafting the recommendation, needs a new agreement.
