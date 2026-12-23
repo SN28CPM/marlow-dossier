@@ -32,7 +32,7 @@ Fix today. Why: Can be fixed today and addressed in the Thursday meeting.
 
 ## Who it affected
 
-All 6 files, drafted between 00:02 and 09:04. What did not happen: Didn't generate a draft as there was no input from the Screen (Northlines system).
+All 6 files, drafted between 00:02 and 09:04. What did not happen: the drafts did not show the real Screen status, as there was no input from Screen (Northline's system). Every draft said Screen review instead.
 
 ## What we did and what happens next
 
