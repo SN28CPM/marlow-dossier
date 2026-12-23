@@ -56,13 +56,13 @@ the multiple back and forth, possibility of duplicate records, the multiple syst
 | Calls Priya to say it is "a different Ortega, note it and move on" | Human |  |
 | Nearly writes "noted" into the draft, and Elena stops her | Human |  |
 | Re-reads the email and sees $600k going to Ortega Freight, 30% owned by Lina | Automate | System can check and point it out in the initial draft |
-| Pulls the parent financials and sees footnote 7: Harbor Components is 34% of revenue | Automate | A database  check and includes that in the draft |
+| Pulls the parent financials and sees footnote 7: Harbor Components is 34% of revenue | Human |  |
 | Looks for the subsidiary pack and finds it missing | Automate | A database  check and includes that in the draft |
 | Emails Marcus asking for the subsidiary pack | Human |  |
 | Starts the memo by copying last year's file | Automate | Draft a copy based on last years file |
 | Checks the calendar and sees committee is six days away | Human |  |
 | (not reached) Sends the memo for compliance review | Human |  |
-| (not reached) Reviews the memo, and returns it if rule 1, 2 or 3 is missed | Automate | the system would be able to check the logic and present results |
+| (not reached) Reviews the memo, and returns it if rule 1, 2 or 3 is missed | Human |  |
 | (not reached) Clears or escalates the Screen case | Human |  |
 | (not reached) Signs the memo for committee | Human |  |
 | (not reached) Committee sits and decides | Human |  |
@@ -80,10 +80,8 @@ A tick means the step scores high on that question.
 | Finds the waiver under the old Harbor Logistics folder and leaves it there | ✓ |  |  |  | ✓ | 2 |
 | Screening returns review on case NS-4491 | ✓ |  | ✓ |  | ✓ | 3 |
 | Re-reads the email and sees $600k going to Ortega Freight, 30% owned by Lina | ✓ |  |  |  | ✓ | 2 |
-| Pulls the parent financials and sees footnote 7: Harbor Components is 34% of revenue | ✓ |  | ✓ |  | ✓ | 3 |
 | Looks for the subsidiary pack and finds it missing | ✓ | ✓ | ✓ |  | ✓ | 4 |
 | Starts the memo by copying last year's file | ✓ | ✓ | ✓ |  | ✓ | 4 |
-| (not reached) Reviews the memo, and returns it if rule 1, 2 or 3 is missed | ✓ |  |  | ✓ | ✓ | 3 |
 
 ## The step to build first
 
