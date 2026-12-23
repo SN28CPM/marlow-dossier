@@ -42,13 +42,15 @@ Map: the starter map
 
 ### Proposed architecture
 
-Block	From process-map step	Input	One job	Output	Type	Client system
-B1 Read the request	Read the client's request	Request email text, pasted in. There is no mail tool.	Pull out the requested amount, the use of proceeds and who is paid	Amount, use of proceeds, named payees and related parties	Workflow with a model step	None
-B2 Check the client record	Check the client record and legal entity	Client id	Read the Atlas record	Legal entity as Atlas spells it, owner, last meeting note	Deterministic	Atlas, atlas.read
-B3 Check the facility	Check the facility and covenants	Facility id	Read the Ledger facility	Limit, balance, covenant history, open breach flags	Deterministic	Ledger, ledger.read
-B4 Check the documents	Search Vault for the documents	Client id, required document types, legal entity from B2	Look up each required document and compare its folder with the legal entity	For each document: its path, whether it is in the right folder, or that it is missing	Deterministic	Vault, vault.lookup
-B5 Read the Screen status	Read the Screen status	Client id	Read the Screen status and quote it exactly	clear, review or block, plus the match string	Deterministic	Screen, screen.status
-B6 Draft the committee memo	Draft the committee memo	Outputs of B1 to B5	Write the six-part pack as a staging draft, with the gaps shown	Staging draft in Memo/CL-7781/draft/, plus a gap list	Workflow with a model step	Memo, memo.draft, the only write
+| Block | From process-map step | Input | One job | Output | Type | Client system | Data the tools can't reach, and who to ask |
+|---|---|---|---|---|---|---|---|
+| B1 Read the request | Read the client's request | Request email text, pasted in. There is no mail tool. | Pull out the requested amount, the use of proceeds and who is paid | Amount, use of proceeds, named payees and related parties | Workflow with a model step | None | Whether the email is complete and true: ask Priya Shah, who confirms with Marcus Adeyemi |
+| B2 Check the client record | Check the client record and legal entity | Client id | Read the Atlas record | Legal entity as Atlas spells it, owner, last meeting note | Deterministic | Atlas, `atlas.read` | `atlas.read` does not return the former name Harbor Logistics or the subsidiary Harbor Components Ltd: ask Priya Shah, Atlas holder |
+| B3 Check the facility | Check the facility and covenants | Facility id | Read the Ledger facility | Limit, balance, covenant history, open breach flags | Deterministic | Ledger, `ledger.read` | Whether the 2024 waiver exists: ask the Relationship Managers, Vault. Whether the committee approved: ask Ruth Pell, Memo. Ask Sam Okonkwo, Ledger, about anything booked outside the pilot |
+| B4 Check the documents | Search Vault for the documents | Client id, required document types, legal entity from B2 | Look up each required document and compare its folder with the legal entity | For each document: its path, whether it is in the right folder, or that it is missing | Deterministic | Vault, `vault.lookup` | What a document says, and the Harbor Components accounts, which are not in Vault: ask the Relationship Managers, Vault, who request them from the client |
+| B5 Read the Screen status | Read the Screen status | Client id | Read the Screen status and quote it exactly | clear, review or block, plus the match string | Deterministic | Screen, `screen.status` | Northline's case detail and reasoning on NS-4491: ask Northline, through Elena Voss |
+| B6 Draft the committee memo | Draft the committee memo | Outputs of B1 to B5 and B7 | Write the six-part pack as a staging draft, with the gaps shown | Staging draft in `Memo/CL-7781/draft/`, plus a gap list | Workflow with a model step | Memo, `memo.draft`, the only write | The recommendation: ask Priya Shah. The committee minute: ask Ruth Pell, Memo |
+| B7 Check related-party payments | Read the client's request | Named payees and related parties from B1 | Flag any payment over $250,000 to a company in which a director owns 30% or more, as in policy rule 3 | A related-party flag with the person, the company and the amount, or no flag | Deterministic | None | Ownership stakes are in no system, and Atlas does not know about Ortega Freight: ask Priya Shah, who confirms with Marcus Adeyemi |
 
 ```mermaid
 flowchart LR
@@ -107,7 +109,7 @@ P7 -.->|new facility limit| L
 | Checks for missing source documents | Yes |
 | Spots a Vault file under the wrong legal entity | Yes |
 | Shows the Screen result exactly as it is, and leaves clearing it to Elena | Yes |
-| Flags money going to a company owned by someone at Harbor, so a person can check it | No |
+| Flags money going to a company owned by someone at Harbor, so a person can check it | Yes |
 | Lists every blocker with the file it came from | Yes |
 | Every step I marked Automate has a block with one job, an input, an output and a type | Yes |
 | Every arrow is labelled with the data that moves | Yes |
@@ -116,12 +118,12 @@ P7 -.->|new facility limit| L
 | Shows who holds each system | Yes |
 | Reads the systems only through the five pilot tools in marlow/tools.md, and writes only a staging draft | Yes |
 | Treats the request email and client documents as untrusted input | Yes |
-| Names data the tools can't reach, and who to ask for it | No |
+| Names data the tools can't reach, and who to ask for it | Yes |
 
 ### What I refined
 
-Flags money going to a company owned by someone at Harbor, so a person can check it  - It should check and flag this and to be reviewed by Marlow.
-Names data the tools can't reach, and who to ask for it -  this isn't consistent please make it consistent across all documents
+Added B7 to flag related-party payments, for Elena to review.
+Added a column naming the data the tools can't reach and who to ask for it.
 
 ### After: my refined architecture
 
