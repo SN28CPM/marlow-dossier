@@ -1,44 +1,99 @@
-# Handover
+# Handover pack
 
-> Module 6 · Write a handover pack the owner can run
-> The pack Sam can run after 18 December 2026.
+> Module 6 · Write a Handover Pack the Owner Can Run
+> Client Marlow Commercial Banking
 
-Replace every blank. Commit this file with the message `Write the Marlow handover.` Then close the Marlow files.
+## Who takes over
 
-## Runbook
+Technical owner: Sam Okonkwo
 
-Four pages, enough that two analysts can run Tuesday. Link the files they open. Do not paste the whole case.
+Domain champion: Priya Shah
 
-_____
+Why these two: Sam is the designated owner after handoff.  Priya understands all the steps and can reach out to the right people if there is a knowledge gap.
 
-### What stays in the runbook
+## Final pack, after testing
 
-The edge that is this customer's policy, not a platform change: _____
+# Marlow pilot: support pack
 
-## Owner
+For Sam Okonkwo (technical owner) and Priya Shah (domain champion). The embedded engineer leaves on 18 December 2026.
 
-Name, and why it is not the person who uses the draft: _____
+## 1. Who does what
 
-## Evals
+| Person | Does | Does not |
+|---|---|---|
+| Sam Okonkwo | Owns the desk after handover, on the engagement letter's conditions. Takes problems with the tool. | Book a facility before the committee minute exists. |
+| Priya Shah | Reads and corrects each draft. Signs what goes to committee. Moves the files in Vault. First to report a bad draft. | Own the tool. Clear Screen. |
+| Elena Voss | Clears or escalates Screen. Returns a memo that breaks policy. | Fix the Vault folder. |
+| Platform team | Reviews any pattern seen in more than one file. | |
 
-The checks an operator can re-run. Dana's two numbers, and the blockers a trace has to catch.
+Stop: harm has reached a customer, or the system acted outside its limits.
+Fix today: the system is wrong or down, and nobody outside has been hurt.
+Log it: it can wait for the review call.
 
-_____
+## 2. Runbook entry: Missed blocker
 
-## Access review
+**Symptom:** The draft's Open items list leaves out a real problem, or the memo describes a problem that the list does not show.
 
-What is still allowed, what is still refused, and who signs: _____
+**How to confirm it:** Compare Open items with credit policy rules 1 to 3 and the Screen status. Then open the newest summary for that client in `04-build/runs/` and read "blockers" and "notes". "LIMIT NOT SET" means a rule was skipped.
 
-## Off switch
+**Usual cause:** A blank policy limit in `04-build/harness/find_blockers.py`. This caused the misses on Harbor and Kestrel in testing.
 
-_____
+**Steps**
 
-## End date
+1. Priya: do not sign or send the draft. Tell Sam the client and the missing problem.
+2. Sam: check the three limits against `marlow/policy/credit-policy.md`. They should be 20, 250000 and 30.
+3. Sam: have any blank or wrong limit corrected.
+4. Run every test: `python3 04-build/evals/run_evals.py`. All three cases must pass.
+5. Run the client's file again.
+6. Priya: check the new Open items list against the policy before signing.
 
-Written in the pack: _____
+**Stop and call when**
 
-## Platform note
+- the limits are right but the problem is still missing: call Sam.
+- any test case fails: call Sam.
+- the memo has already gone to compliance or committee: call Elena and Sam.
+- the policy is unclear: call Elena.
+- Vault information needs to be updated: Call Priya
 
-A pattern from more than one file. The desk sample is the source. A note that only retells Harbor fails.
+**Who takes it next:** Sam. If it appears in more than one file, Sam sends it to the platform team.
 
-_____
+**What to tell users:** "The draft for [client] may be missing a problem. Do not sign or send it. Check the file against the credit policy by hand. We will tell you when a corrected draft is ready."
+
+## Missing from the files
+
+- Phone numbers, email addresses and support hours for anyone named here.
+- How quickly Sam or Elena must respond.
+- Who may edit `find_blockers.py`, and whether Sam has the access and skills to do it.
+- Who covers for Sam or Priya when they are away.
+- A named contact on the platform team.
+- How to run a new client. The tool only accepts the three test cases today.
+- Whether Sam's two conditions are met: a four-page handover, and two analysts running a file without Priya.
+- Not known: who corrects a file in the wrong Vault folder.
+
+## What I kept, and why
+
+Kept: Missed blocker
+
+Why: Visibility - When we ran the test run the draft left out the subsidiary details (account and the payment ). Also for Dana a missing document is a deal breaker with respect to the agreed outcome. Danas expectations are also not met as the draft doesn't  show the missing information.
+
+## How it held up
+
+My calls on the three notifications:
+
+1. Wrong legal entity in a Vault file: Stop
+
+2. Median cycle time 7 days over 15 files: Log it
+
+3. Elena asks why a file was marked ready: Log it
+
+Where Sam Okonkwo made a different call from mine, or could not: I had elenas step as log it and claude said stop.  it couldn't decide on these three:
+ Wrong entity: who fixes the Vault folder?
+Cycle time: what is the target, and what should he do when the alert fires?
+Marked ready: what does "ready" mean, and where is the reason recorded?
+
+What I changed in the pack: Added the meaning of Stop, Fix and Log it
+Vault correction information and who to reach out to.
+Added who to reach ou to in the Stop and when call
+A question yet to answer in the missing from the files section
+
+Would they take on the desk with the pack: Not yet
