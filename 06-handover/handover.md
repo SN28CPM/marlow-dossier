@@ -68,7 +68,6 @@ Log it: it can wait for the review call.
 - A named contact on the platform team.
 - How to run a new client. The tool only accepts the three test cases today.
 - Whether Sam's two conditions are met: a four-page handover, and two analysts running a file without Priya.
-- Not known: who corrects a file in the wrong Vault folder.
 
 ## What I kept, and why
 
