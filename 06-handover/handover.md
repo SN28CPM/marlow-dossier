@@ -92,7 +92,6 @@ Marked ready: what does "ready" mean, and where is the reason recorded?
 
 What I changed in the pack: Added the meaning of Stop, Fix and Log it
 Vault correction information and who to reach out to.
-Added who to reach ou to in the Stop and when call
-A question yet to answer in the missing from the files section
+Added who to reach out to in the Stop and when call
 
 Would they take on the desk with the pack: Not yet
