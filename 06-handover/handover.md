@@ -64,6 +64,8 @@ Log it: it can wait for the review call.
 - **Who turns it off:** Sam Okonkwo.
 - **When:** harm has reached a customer, or the system acted outside its limits.
 - **How:** stop using the tool when the initial request email comes in.
+- **Overnight batch:** Sam Okonkwo stops it.
+- **Drafts already made:** archive them.
 - **While it is off:** the team follows the manual process.
 - **Who decides when to start using it again:** Elena Voss, Dana Ruiz and Sam Okonkwo, together.
 
