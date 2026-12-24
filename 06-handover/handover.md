@@ -65,7 +65,7 @@ Log it: it can wait for the review call.
 - **When:** harm has reached a customer, or the system acted outside its limits.
 - **How:** stop using the tool when the initial request email comes in.
 - **While it is off:** the team follows the manual process.
-- **Who decides when to start using it again:** Sam Okonkwo.
+- **Who decides when to start using it again:** Elena Voss, Dana Ruiz and Sam Okonkwo, together.
 
 ## Missing from the files
 
