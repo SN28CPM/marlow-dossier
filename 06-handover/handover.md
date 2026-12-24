@@ -78,6 +78,7 @@ Log it: it can wait for the review call.
 
 - **Problem:** Vault files under the wrong legal entity.
 - **Evidence:** 9 of 30 sampled returned files had this problem, across nine different relationship managers (`marlow/desk-sample.md`, quarter to 30 September 2026).
+- **What we ask the platform team to do:** maintain the entities correctly, and check for duplicates before creating a new one.
 - **Who sends it:** Sam Okonkwo, to the platform team.
 
 ## Missing from the files
