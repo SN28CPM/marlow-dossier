@@ -67,6 +67,13 @@ Log it: it can wait for the review call.
 - **While it is off:** the team follows the manual process.
 - **Who decides when to start using it again:** Elena Voss, Dana Ruiz and Sam Okonkwo, together.
 
+## 4. Weeks 11 to 15
+
+| Weeks | Dates | Phase | Who runs it |
+|---|---|---|---|
+| 11 to 13 | 21 December 2026 to 8 January 2027 | Hypercare | Development team |
+| 14 to 15 | 11 to 22 January 2027 | Widen to the rest of the desk | The desk |
+
 ## Missing from the files
 
 - Phone numbers, email addresses and support hours for anyone named here.
