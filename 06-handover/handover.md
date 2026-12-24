@@ -74,6 +74,12 @@ Log it: it can wait for the review call.
 | 11 to 13 | 21 December 2026 to 8 January 2027 | Hypercare | Sam Okonkwo |
 | 14 to 15 | 11 to 22 January 2027 | Widen to the rest of the desk | The desk, led by Sam Okonkwo |
 
+## 5. Platform note
+
+- **Problem:** Vault files under the wrong legal entity.
+- **Evidence:** 9 of 30 sampled returned files had this problem, across nine different relationship managers (`marlow/desk-sample.md`, quarter to 30 September 2026).
+- **Who sends it:** Sam Okonkwo, to the platform team.
+
 ## Missing from the files
 
 - Phone numbers, email addresses and support hours for anyone named here.
