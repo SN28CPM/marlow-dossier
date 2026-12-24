@@ -59,6 +59,14 @@ Log it: it can wait for the review call.
 
 **What to tell users:** "The draft for [client] may be missing a problem. Do not sign or send it. Check the file against the credit policy by hand. We will tell you when a corrected draft is ready."
 
+## 3. Off switch
+
+- **Who turns it off:** Sam Okonkwo.
+- **When:** harm has reached a customer, or the system acted outside its limits.
+- **How:** stop using the tool when the initial request email comes in.
+- **While it is off:** the team follows the manual process.
+- **Who decides when to start using it again:** Sam Okonkwo.
+
 ## Missing from the files
 
 - Phone numbers, email addresses and support hours for anyone named here.
