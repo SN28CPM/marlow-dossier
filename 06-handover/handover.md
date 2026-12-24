@@ -71,7 +71,7 @@ Log it: it can wait for the review call.
 
 | Weeks | Dates | Phase | Who runs it |
 |---|---|---|---|
-| 11 to 13 | 21 December 2026 to 8 January 2027 | Hypercare | Sharath Nallapaneni, embedded engineer (FDE) |
+| 11 to 13 | 21 December 2026 to 8 January 2027 | Hypercare | Sam Okonkwo |
 | 14 to 15 | 11 to 22 January 2027 | Widen to the rest of the desk | The desk, led by Sam Okonkwo |
 
 ## Missing from the files
